@@ -1,0 +1,1602 @@
+#EXTM3U
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#EXTINF:-1 tvg-id="CartoonNetwork.pk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="✳️EKTV✳️",Cartoon Network   
+https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/live/87H/chunks.m3u8
+#EXTINF:-1 tvg-id="MasalaTV.pk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/id/0/06/Logo_Hum_Masala.jpeg" group-title="✳️EKTV✳️",Masala TV
+https://cdn4.mjunoon.tv:8087/streamtest/81M/chunks.m3u8
+#EXTINF:-1 tvg-id="APlusTV.pk@SD" tvg-logo="https://i.imgur.com/uu0UJme.png" group-title="✳️EKTV✳️",A-Plus TV
+https://cdn4.mjunoon.tv:8087/streamtest/118M/chunks.m3u8
+#EXTINF:-1 tvg-id="BolEntertainment.pk@HD" tvg-logo="https://i.imgur.com/eajSRFo.png" group-title="✳️EKTV✳️",Bol Entertainment
+https://vodzong.mjunoon.tv:8087/streamtest/Channel5-159-4/playlist.m3u8
+#EXTINF:-1 tvg-id="FalakTV.pk@SD" tvg-logo="https://i.imgur.com/2TqlNsI.png" group-title="✳️EKTV✳️",Falak TV
+https://falak.rst.ae/index.m3u8
+#EXTINF:-1 tvg-id="HumTV.pk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/e/e4/Hum_TV_2013.png" group-title="✳️EKTV✳️",Hum TV
+https://cdn4.mjunoon.tv:8087/streamtest/82M/chunks.m3u8
+#EXTINF:-1 tvg-id="JeremiahTV.pk@SD" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Jeremiah%20TV.jpeg" group-title="✳️EKTV✳️",Jeremiah TV
+https://x.streamablecloud.com/stream/hls/jeremiahtv/index.m3u8
+#EXTINF:-1 tvg-id="Minimax.pk@SD" tvg-logo="https://i.imgur.com/TJvf8vd.png" group-title="✳️EKTV✳️",Minimax
+https://vodzong.mjunoon.tv:8087/streamtest/disckids-157-1/playlist.m3u8
+#EXTINF:-1 tvg-id="JalwaTV.pk@SD" tvg-logo="https://i.imgur.com/HWb5Iat.png" group-title="✳️EKTV✳️",Jalwa TV
+https://vodzong.mjunoon.tv:8087/streamtest/JalwaTV-135/live/135M/chunks.m3u8
+#EXTINF:-1 tvg-id="JooMusic.pk@SD" tvg-logo="https://i.imgur.com/KHuKQQL.png" group-title="✳️EKTV✳️",JooMusic
+https://livecdn.live247stream.com/joomusic/tv/playlist.m3u8
+#EXTINF:-1 tvg-id="24NewsHD.pk@SD" tvg-logo="https://i.imgur.com/IH6AaWm.jpeg" group-title="✳️EKTV✳️",24 News
+https://cdn4.mjunoon.tv:8087/streamtest/146M/chunks.m3u8
+#EXTINF:-1 tvg-id="365News.pk@SD" tvg-logo="https://i.imgur.com/8I6PWof.png" group-title="✳️EKTV✳️",365 News
+https://cdn4.mjunoon.tv:8087/streamtest/140M/chunks.m3u8
+#EXTINF:-1 tvg-id="ABNNews.pk@SD" tvg-logo="https://i.imgur.com/R7BThkR.jpeg" group-title="News",ABN News (360p)
+https://vodzong.mjunoon.tv:8087/streamtest/ABN-161/playlist.m3u8
+#EXTINF:-1 tvg-id="CapitalTV.pk@SD" tvg-logo="https://i.imgur.com/UxAE5O4.png" group-title="News",Capital TV
+https://cdn4.mjunoon.tv:8087/streamtest/111M/chunks.m3u8
+#EXTINF:-1 tvg-id="DunyaNews.pk@SD" tvg-logo="https://i.imgur.com/1PbtW0y.png" group-title="News",Dunya News (INT Feed) (720p) [Not 24/7]
+https://intl.dunyanews.tv/livehd/ngrp:dunyalivehd_2_all/playlist.m3u8
+#EXTINF:-1 tvg-id="KTNNews.pk@SD" tvg-logo="https://i.imgur.com/RtEzpPQ.png" group-title="News",KTN News (360p)
+https://vodzong.mjunoon.tv:8087/streamtest/KTNNews-151/playlist.m3u8
+#EXTINF:-1 tvg-id="LahoreNews.pk@SD" tvg-logo="https://i.imgur.com/bQfQeEA.jpeg" group-title="News",Lahore News (720p) [Not 24/7]
+https://vcdn.dunyanews.tv/lahorelive/ngrp:lnews_1_all/playlist.m3u8
+#EXTINF:-1 tvg-id="MNews.pk@SD" tvg-logo="https://mnews.pk/wp-content/uploads/2025/10/mnews-logo-news.png" group-title="News",M News (1080p)
+https://cdn.rabta.stream/M-News/index.m3u8
+#EXTINF:-1 tvg-id="NeoNews.pk@SD" tvg-logo="https://i.imgur.com/9mrbPRs.png" group-title="News",Neo News (1080p)
+https://vodzong.mjunoon.tv:8087/streamtest/Neo-110/playlist.m3u8
+#EXTINF:-1 tvg-id="NewsOne.pk@SD" tvg-logo="https://i.imgur.com/2N45SPQ.png" group-title="News",News One (720p)
+https://vodzong.mjunoon.tv:8087/streamtest/NEWS1-128/playlist.m3u8
+#EXTINF:-1 tvg-id="SuchTV.pk@SD" tvg-logo="https://i.imgur.com/yYMh3JJ.png" group-title="News",Such TV (1080p)
+https://video.primexsports.com/suchnews/live/playlist.m3u8
+#EXTINF:-1 tvg-id="FazalTV.pk@SD" tvg-logo="https://i.imgur.com/c0fvKia.png" group-title="Religious",Fazal TV (1080p)
+http://cdn9.live247stream.com/punjabitvcanada/tv/playlist.m3u8
+#EXTINF:-1 tvg-id="GraceNetwork.pk@SD" tvg-logo="https://i.imgur.com/QSaZPJ4.png" group-title="Religious",Grace Network (720p)
+https://livecdn.live247stream.com/grace/tv/playlist.m3u8
+#EXTINF:-1 tvg-id="IsaacTV.pk@SD" tvg-logo="https://i.imgur.com/RHDbsiO.png" group-title="Religious",Isaac TV (720p)
+https://livecdn.live247stream.com/isaac/tv/playlist.m3u8
+#EXTINF:-1 tvg-id="JoshuaTV.pk@SD" tvg-logo="https://i.imgur.com/x9xPR2h.png" group-title="Religious",Joshua TV (720p)
+https://livecdn.live247stream.com/joshua/tv/playlist.m3u8
+#EXTINF:-1 tvg-id="KingTV.pk@SD" tvg-logo="https://i.imgur.com/dujrwRE.png" group-title="Religious",King TV (720p) [Not 24/7]
+https://streamer12.vdn.dstreamone.net/kingtv/kingtv/playlist.m3u8
+#EXTINF:-1 tvg-id="MadaniChannelEnglish.pk@SD" tvg-logo="https://i.imgur.com/Abi9j0A.png" group-title="Religious",Madani Channel English (720p)
+https://streaming.madanichannel.tv/static/streaming-playlists/hls/c6a600b0-82cb-454a-8953-2bb2bb372edc/master.m3u8
+#EXTINF:-1 tvg-id="MadaniChannelUrdu.pk@SD" tvg-logo="https://i.imgur.com/MitLeCJ.png" group-title="Religious",Madani Channel Urdu (720p)
+https://streaming.madanichannel.tv/static/streaming-playlists/hls/b9790f10-cb0d-4e30-82bf-84a756234e58/master.m3u8
+#EXTINF:-1 tvg-id="PaighanTV.pk@SD" tvg-logo="https://i.imgur.com/zokC3gO.png" group-title="Religious;Education",Paighan TV
+https://cdn4.mjunoon.tv:8087/streamtest/107M/chunks.m3u8
+#EXTINF:-1 tvg-id="MSports.pk@SD" tvg-logo="https://msports.pk/wp-content/uploads/2026/02/m-sports-300.png" group-title="Sports",M Sports (1080p)
+https://cdn.rabta.stream/M-Sports/index.m3u8
+#EXTINF:-1 tvg-id="DiscoverPakistan.pk@SD" tvg-logo="https://i.imgur.com/IJH47fJ.png" group-title="Travel",Discover Pakistan (1080p)
+https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8
+#EXTINF:-1 tvg-id="PaighamTelevision.pk@SD" tvg-logo="https://papaji.freetvindia.com/media/1655_FreeTV_Paigam.png" group-title="Undefined",Paigham Television (576p)
+https://samitaorigin.tangotv.in/PAIGAMTV/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 tvg-id="PMITV.pk@SD" tvg-logo="https://i.imgur.com/SfyCwXj.png" group-title="Undefined",PMI TV (720p) [Not 24/7]
+https://cdn.live247stream.com/pmi/tv/playlist.m3u8
+#EXTINF:-1 tvg-id="PraiseTV.pk@SD" tvg-logo="https://i.imgur.com/T9fIdLs.png" group-title="Undefined",Praise TV (720p)
+https://livecdn.live247stream.com/praise/tv/playlist.m3u8
+#EXTINF:-1 tvg-id="PTVHome.pk@SD" tvg-logo="https://i.imgur.com/O1Bavlz.png" group-title="Undefined",PTV Home
+http://103.86.132.58:9981/stream/service/2c87c87feb544ce8d317aa60f5cafa62
+#EXTINF:-1 tvg-id="SamaaTV.pk@SD" tvg-logo="https://i.imgur.com/r3U4A1P.png" group-title="Undefined",Samaa TV (576p)
+https://vodzong.mjunoon.tv:8087/streamtest/SAMAA-173/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://otapp.store/uploads/tv_image/sm/9xm.png" group-title="✳️EKTV✳️",9XM
+https://wiselp.wiseplayout.com/9XM/master.m3u8
+#EXTINF:-1 tvg-logo="https://otapp.store/uploads/tv_image/sm/9xm.png" group-title="✳️EKTV✳️",9XM🌀
+http://103.175.73.12:8080/live/155/155_0.m3u8
+
+#EXTINF:-1 group-title="✳️EKTV✳️" ,D-Sport
+http://103.175.73.12:8080/live/280/280_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 903
+http://103.175.73.12:8080/live/903/903_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 834
+http://103.175.73.12:8080/live/834/834_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 379
+http://103.175.73.12:8080/live/379/379_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 151
+http://103.175.73.12:8080/live/151/151_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 157
+http://103.175.73.12:8080/live/157/157_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 158
+http://103.175.73.12:8080/live/158/158_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 159
+http://103.175.73.12:8080/live/159/159_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 160
+http://103.175.73.12:8080/live/160/160_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 161
+http://103.175.73.12:8080/live/161/161_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 181
+http://103.175.73.12:8080/live/181/181_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 178
+http://103.175.73.12:8080/live/178/178_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 191
+http://103.175.73.12:8080/live/191/191_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 240
+http://103.175.73.12:8080/live/240/240_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 247
+http://103.175.73.12:8080/live/247/247_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 397
+http://103.175.73.12:8080/live/397/397_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 469
+http://103.175.73.12:8080/live/469/469_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 639
+http://103.175.73.12:8080/live/639/639_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 318
+http://103.175.73.12:8080/live/318/318_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 811
+http://103.175.73.12:8080/live/811/811_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 711
+http://103.175.73.12:8080/live/711/711_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 640
+http://103.175.73.12:8080/live/640/640_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 771
+http://103.175.73.12:8080/live/771/771_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 712
+http://103.175.73.12:8080/live/712/712_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 713
+http://103.175.73.12:8080/live/713/713_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 584
+http://103.175.73.12:8080/live/584/584_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 367
+http://103.175.73.12:8080/live/367/367_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 271
+http://103.175.73.12:8080/live/271/271_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 274
+http://103.175.73.12:8080/live/274/274_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 372
+http://103.175.73.12:8080/live/372/372_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 375
+http://103.175.73.12:8080/live/375/375_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 378
+http://103.175.73.12:8080/live/378/378_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 382
+http://103.175.73.12:8080/live/382/382_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 270
+http://103.175.73.12:8080/live/270/270_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 257
+http://103.175.73.12:8080/live/257/257_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 258
+http://103.175.73.12:8080/live/258/258_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 259
+http://103.175.73.12:8080/live/259/259_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 823
+http://103.175.73.12:8080/live/823/823_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 245
+http://103.175.73.12:8080/live/245/245_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 239
+http://103.175.73.12:8080/live/239/239_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 200
+http://103.175.73.12:8080/live/200/200_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 201
+http://103.175.73.12:8080/live/201/201_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 202
+http://103.175.73.12:8080/live/202/202_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 197
+http://103.175.73.12:8080/live/197/197_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 198
+http://103.175.73.12:8080/live/198/198_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 189
+http://103.175.73.12:8080/live/189/189_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 180
+http://103.175.73.12:8080/live/180/180_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 176
+http://103.175.73.12:8080/live/176/176_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 174
+http://103.175.73.12:8080/live/174/174_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 175
+http://103.175.73.12:8080/live/175/175_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 173
+http://103.175.73.12:8080/live/173/173_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 662
+http://103.175.73.12:8080/live/662/662_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 663
+http://103.175.73.12:8080/live/663/663_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 664
+http://103.175.73.12:8080/live/664/664_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 695
+http://103.175.73.12:8080/live/695/695_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 658
+http://103.175.73.12:8080/live/658/658_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 467
+http://103.175.73.12:8080/live/467/467_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 660
+http://103.175.73.12:8080/live/660/660_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 709
+http://103.175.73.12:8080/live/709/709_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 778
+http://103.175.73.12:8080/live/778/778_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 810
+http://103.175.73.12:8080/live/810/810_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 13
+http://103.175.73.12:8080/live/13/13_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 15
+http://103.175.73.12:8080/live/15/15_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 17
+http://103.175.73.12:8080/live/17/17_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 18
+http://103.175.73.12:8080/live/18/18_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 19
+http://103.175.73.12:8080/live/19/19_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 20
+http://103.175.73.12:8080/live/20/20_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 22
+http://103.175.73.12:8080/live/22/22_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 23
+http://103.175.73.12:8080/live/23/23_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 29
+http://103.175.73.12:8080/live/29/29_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 43
+http://103.175.73.12:8080/live/43/43_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 44
+http://103.175.73.12:8080/live/44/44_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 46
+http://103.175.73.12:8080/live/46/46_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 47
+http://103.175.73.12:8080/live/47/47_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 48
+http://103.175.73.12:8080/live/48/48_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 49
+http://103.175.73.12:8080/live/49/49_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 51
+http://103.175.73.12:8080/live/51/51_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 52
+http://103.175.73.12:8080/live/52/52_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 53
+http://103.175.73.12:8080/live/53/53_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 54
+http://103.175.73.12:8080/live/54/54_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 55
+http://103.175.73.12:8080/live/55/55_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 64
+http://103.175.73.12:8080/live/64/64_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 87
+http://103.175.73.12:8080/live/87/87_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 89
+http://103.175.73.12:8080/live/89/89_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 92
+http://103.175.73.12:8080/live/92/92_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 93
+http://103.175.73.12:8080/live/93/93_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 94
+http://103.175.73.12:8080/live/94/94_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 95
+http://103.175.73.12:8080/live/95/95_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 96
+http://103.175.73.12:8080/live/96/96_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 97
+http://103.175.73.12:8080/live/97/97_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 98
+http://103.175.73.12:8080/live/98/98_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 99
+http://103.175.73.12:8080/live/99/99_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 100
+http://103.175.73.12:8080/live/100/100_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 101
+http://103.175.73.12:8080/live/101/101_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 102
+http://103.175.73.12:8080/live/102/102_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 103
+http://103.175.73.12:8080/live/103/103_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 104
+http://103.175.73.12:8080/live/104/104_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 105
+http://103.175.73.12:8080/live/105/105_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 106
+http://103.175.73.12:8080/live/106/106_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 107
+http://103.175.73.12:8080/live/107/107_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 115
+http://103.175.73.12:8080/live/115/115_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 116
+http://103.175.73.12:8080/live/116/116_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 117
+http://103.175.73.12:8080/live/117/117_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 119
+http://103.175.73.12:8080/live/119/119_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 143
+http://103.175.73.12:8080/live/143/143_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 165
+http://103.175.73.12:8080/live/165/165_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 166
+http://103.175.73.12:8080/live/166/166_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 167
+http://103.175.73.12:8080/live/167/167_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 169
+http://103.175.73.12:8080/live/169/169_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 170
+http://103.175.73.12:8080/live/170/170_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 182
+http://103.175.73.12:8080/live/182/182_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 183
+http://103.175.73.12:8080/live/183/183_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 187
+http://103.175.73.12:8080/live/187/187_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 213
+http://103.175.73.12:8080/live/213/213_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 223
+http://103.175.73.12:8080/live/223/223_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 225
+http://103.175.73.12:8080/live/225/225_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 228
+http://103.175.73.12:8080/live/228/228_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 229
+http://103.175.73.12:8080/live/229/229_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 237
+http://103.175.73.12:8080/live/237/237_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 241
+http://103.175.73.12:8080/live/241/241_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 243
+http://103.175.73.12:8080/live/243/243_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 244
+http://103.175.73.12:8080/live/244/244_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 248
+http://103.175.73.12:8080/live/248/248_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 249
+http://103.175.73.12:8080/live/249/249_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 256
+http://103.175.73.12:8080/live/256/256_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 263
+http://103.175.73.12:8080/live/263/263_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 294
+http://103.175.73.12:8080/live/294/294_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 295
+http://103.175.73.12:8080/live/295/295_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 296
+http://103.175.73.12:8080/live/296/296_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 297
+http://103.175.73.12:8080/live/297/297_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 298
+http://103.175.73.12:8080/live/298/298_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 301
+http://103.175.73.12:8080/live/301/301_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 302
+http://103.175.73.12:8080/live/302/302_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 303
+http://103.175.73.12:8080/live/303/303_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 304
+http://103.175.73.12:8080/live/304/304_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 305
+http://103.175.73.12:8080/live/305/305_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 306
+http://103.175.73.12:8080/live/306/306_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 307
+http://103.175.73.12:8080/live/307/307_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 308
+http://103.175.73.12:8080/live/308/308_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 309
+http://103.175.73.12:8080/live/309/309_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 310
+http://103.175.73.12:8080/live/310/310_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 311
+http://103.175.73.12:8080/live/311/311_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 312
+http://103.175.73.12:8080/live/312/312_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 316
+http://103.175.73.12:8080/live/316/316_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 335
+http://103.175.73.12:8080/live/335/335_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 336
+http://103.175.73.12:8080/live/336/336_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 338
+http://103.175.73.12:8080/live/338/338_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 339
+http://103.175.73.12:8080/live/339/339_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 340
+http://103.175.73.12:8080/live/340/340_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 341
+http://103.175.73.12:8080/live/341/341_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 342
+http://103.175.73.12:8080/live/342/342_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 343
+http://103.175.73.12:8080/live/343/343_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 344
+http://103.175.73.12:8080/live/344/344_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 380
+http://103.175.73.12:8080/live/380/380_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 381
+http://103.175.73.12:8080/live/381/381_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 411
+http://103.175.73.12:8080/live/411/411_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 427
+http://103.175.73.12:8080/live/427/427_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 445
+http://103.175.73.12:8080/live/445/445_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 449
+http://103.175.73.12:8080/live/449/449_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 453
+http://103.175.73.12:8080/live/453/453_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 468
+http://103.175.73.12:8080/live/468/468_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 471
+http://103.175.73.12:8080/live/471/471_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 573
+http://103.175.73.12:8080/live/573/573_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 575
+http://103.175.73.12:8080/live/575/575_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 576
+http://103.175.73.12:8080/live/576/576_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 577
+http://103.175.73.12:8080/live/577/577_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 578
+http://103.175.73.12:8080/live/578/578_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 580
+http://103.175.73.12:8080/live/580/580_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 586
+http://103.175.73.12:8080/live/586/586_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 587
+http://103.175.73.12:8080/live/587/587_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 588
+http://103.175.73.12:8080/live/588/588_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 589
+http://103.175.73.12:8080/live/589/589_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 590
+http://103.175.73.12:8080/live/590/590_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 591
+http://103.175.73.12:8080/live/591/591_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 592
+http://103.175.73.12:8080/live/592/592_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 593
+http://103.175.73.12:8080/live/593/593_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 594
+http://103.175.73.12:8080/live/594/594_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 595
+http://103.175.73.12:8080/live/595/595_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 596
+http://103.175.73.12:8080/live/596/596_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 597
+http://103.175.73.12:8080/live/597/597_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 598
+http://103.175.73.12:8080/live/598/598_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 600
+http://103.175.73.12:8080/live/600/600_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 601
+http://103.175.73.12:8080/live/601/601_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 603
+http://103.175.73.12:8080/live/603/603_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 604
+http://103.175.73.12:8080/live/604/604_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 605
+http://103.175.73.12:8080/live/605/605_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 606
+http://103.175.73.12:8080/live/606/606_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 607
+http://103.175.73.12:8080/live/607/607_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 609
+http://103.175.73.12:8080/live/609/609_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 610
+http://103.175.73.12:8080/live/610/610_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 611
+http://103.175.73.12:8080/live/611/611_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 617
+http://103.175.73.12:8080/live/617/617_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 620
+http://103.175.73.12:8080/live/620/620_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 621
+http://103.175.73.12:8080/live/621/621_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 623
+http://103.175.73.12:8080/live/623/623_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 625
+http://103.175.73.12:8080/live/625/625_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 626
+http://103.175.73.12:8080/live/626/626_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 627
+http://103.175.73.12:8080/live/627/627_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 628
+http://103.175.73.12:8080/live/628/628_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 630
+http://103.175.73.12:8080/live/630/630_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 633
+http://103.175.73.12:8080/live/633/633_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 634
+http://103.175.73.12:8080/live/634/634_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 635
+http://103.175.73.12:8080/live/635/635_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 636
+http://103.175.73.12:8080/live/636/636_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 638
+http://103.175.73.12:8080/live/638/638_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 641
+http://103.175.73.12:8080/live/641/641_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 642
+http://103.175.73.12:8080/live/642/642_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 648
+http://103.175.73.12:8080/live/648/648_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 649
+http://103.175.73.12:8080/live/649/649_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 650
+http://103.175.73.12:8080/live/650/650_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 651
+http://103.175.73.12:8080/live/651/651_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 652
+http://103.175.73.12:8080/live/652/652_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 653
+http://103.175.73.12:8080/live/653/653_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 655
+http://103.175.73.12:8080/live/655/655_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 656
+http://103.175.73.12:8080/live/656/656_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 657
+http://103.175.73.12:8080/live/657/657_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 669
+http://103.175.73.12:8080/live/669/669_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 693
+http://103.175.73.12:8080/live/693/693_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 694
+http://103.175.73.12:8080/live/694/694_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 699
+http://103.175.73.12:8080/live/699/699_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 700
+http://103.175.73.12:8080/live/700/700_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 701
+http://103.175.73.12:8080/live/701/701_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 702
+http://103.175.73.12:8080/live/702/702_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 704
+http://103.175.73.12:8080/live/704/704_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 705
+http://103.175.73.12:8080/live/705/705_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 706
+http://103.175.73.12:8080/live/706/706_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 707
+http://103.175.73.12:8080/live/707/707_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 708
+http://103.175.73.12:8080/live/708/708_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 710
+http://103.175.73.12:8080/live/710/710_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 714
+http://103.175.73.12:8080/live/714/714_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 718
+http://103.175.73.12:8080/live/718/718_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 719
+http://103.175.73.12:8080/live/719/719_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 770
+http://103.175.73.12:8080/live/770/770_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 772
+http://103.175.73.12:8080/live/772/772_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 774
+http://103.175.73.12:8080/live/774/774_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 775
+http://103.175.73.12:8080/live/775/775_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 776
+http://103.175.73.12:8080/live/776/776_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 777
+http://103.175.73.12:8080/live/777/777_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 779
+http://103.175.73.12:8080/live/779/779_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 780
+http://103.175.73.12:8080/live/780/780_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 781
+http://103.175.73.12:8080/live/781/781_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 782
+http://103.175.73.12:8080/live/782/782_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 784
+http://103.175.73.12:8080/live/784/784_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 786
+http://103.175.73.12:8080/live/786/786_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 787
+http://103.175.73.12:8080/live/787/787_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 788
+http://103.175.73.12:8080/live/788/788_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 792
+http://103.175.73.12:8080/live/792/792_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 793
+http://103.175.73.12:8080/live/793/793_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 794
+http://103.175.73.12:8080/live/794/794_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 795
+http://103.175.73.12:8080/live/795/795_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 796
+http://103.175.73.12:8080/live/796/796_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 797
+http://103.175.73.12:8080/live/797/797_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 798
+http://103.175.73.12:8080/live/798/798_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 799
+http://103.175.73.12:8080/live/799/799_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 801
+http://103.175.73.12:8080/live/801/801_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 802
+http://103.175.73.12:8080/live/802/802_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 803
+http://103.175.73.12:8080/live/803/803_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 804
+http://103.175.73.12:8080/live/804/804_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 808
+http://103.175.73.12:8080/live/808/808_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 809
+http://103.175.73.12:8080/live/809/809_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 812
+http://103.175.73.12:8080/live/812/812_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 813
+http://103.175.73.12:8080/live/813/813_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 814
+http://103.175.73.12:8080/live/814/814_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 815
+http://103.175.73.12:8080/live/815/815_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 816
+http://103.175.73.12:8080/live/816/816_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 817
+http://103.175.73.12:8080/live/817/817_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 818
+http://103.175.73.12:8080/live/818/818_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 819
+http://103.175.73.12:8080/live/819/819_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 820
+http://103.175.73.12:8080/live/820/820_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 821
+http://103.175.73.12:8080/live/821/821_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 822
+http://103.175.73.12:8080/live/822/822_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 824
+http://103.175.73.12:8080/live/824/824_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 826
+http://103.175.73.12:8080/live/826/826_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 827
+http://103.175.73.12:8080/live/827/827_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 828
+http://103.175.73.12:8080/live/828/828_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 829
+http://103.175.73.12:8080/live/829/829_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 830
+http://103.175.73.12:8080/live/830/830_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 831
+http://103.175.73.12:8080/live/831/831_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 832
+http://103.175.73.12:8080/live/832/832_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 833
+http://103.175.73.12:8080/live/833/833_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 835
+http://103.175.73.12:8080/live/835/835_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 836
+http://103.175.73.12:8080/live/836/836_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 837
+http://103.175.73.12:8080/live/837/837_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 838
+http://103.175.73.12:8080/live/838/838_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 839
+http://103.175.73.12:8080/live/839/839_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 840
+http://103.175.73.12:8080/live/840/840_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 843
+http://103.175.73.12:8080/live/843/843_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 844
+http://103.175.73.12:8080/live/844/844_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 848
+http://103.175.73.12:8080/live/848/848_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 849
+http://103.175.73.12:8080/live/849/849_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 850
+http://103.175.73.12:8080/live/850/850_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 851
+http://103.175.73.12:8080/live/851/851_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 852
+http://103.175.73.12:8080/live/852/852_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 853
+http://103.175.73.12:8080/live/853/853_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 854
+http://103.175.73.12:8080/live/854/854_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 855
+http://103.175.73.12:8080/live/855/855_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 856
+http://103.175.73.12:8080/live/856/856_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 869
+http://103.175.73.12:8080/live/869/869_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 870
+http://103.175.73.12:8080/live/870/870_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 871
+http://103.175.73.12:8080/live/871/871_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 872
+http://103.175.73.12:8080/live/872/872_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 874
+http://103.175.73.12:8080/live/874/874_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 876
+http://103.175.73.12:8080/live/876/876_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 878
+http://103.175.73.12:8080/live/878/878_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 879
+http://103.175.73.12:8080/live/879/879_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 881
+http://103.175.73.12:8080/live/881/881_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 882
+http://103.175.73.12:8080/live/882/882_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 898
+http://103.175.73.12:8080/live/898/898_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 899
+http://103.175.73.12:8080/live/899/899_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 900
+http://103.175.73.12:8080/live/900/900_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 901
+http://103.175.73.12:8080/live/901/901_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 902
+http://103.175.73.12:8080/live/902/902_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 904
+http://103.175.73.12:8080/live/904/904_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 905
+http://103.175.73.12:8080/live/905/905_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 906
+http://103.175.73.12:8080/live/906/906_0.m3u8
+#EXTINF:-1 group-title="✳️EKTV✳️" ,Channel 907
+http://103.175.73.12:8080/live/907/907_0.m3u8
+
+
+
+#EXTM3U
+#EXTINF:-1 tvg-id="GalaxyComedy" tvg-name="Galaxy Comedy" tvg-logo="https://bhoomtv.me/wp-content/uploads/2026/01/Neon-Kollywood-Plus-Logo-1-185x278.png" group-title="Galaxy Network" license_type="clearkey" license_key="d674a1a7f43641a29bd8867d87c7259a:812f55dcde68619fc6ad95951b241d2c",Galaxy Comedy
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d674a1a7f43641a29bd8867d87c7259a:812f55dcde68619fc6ad95951b241d2c
+https://livestream.sunnxt.com/4d0eb3cde30247ada4ade679fdfbaf86/AdithyaTVB_IN_index.mpd
+
+#EXTINF:-1 tvg-id="GalaxyKids" tvg-name="Galaxy Kids" tvg-logo="https://bhoomtv.me/wp-content/uploads/2026/01/Neon-Kollywood-Plus-Logo-1-185x278.png" group-title="Galaxy Network" license_type="clearkey" license_key="05da38a46fb7403088f41434e44de980:488046139a1e1d65323cfe4bb1b30b7b",Galaxy Kids
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=05da38a46fb7403088f41434e44de980:488046139a1e1d65323cfe4bb1b30b7b
+https://livestream.sunnxt.com/3ed29d5b01b546eaa05d184cd87535f1/ChuttiTVB_IN_index.mpd
+
+#EXTINF:-1 tvg-id="GalaxyLife" tvg-name="Galaxy Life" tvg-logo="https://bhoomtv.me/wp-content/uploads/2026/01/Neon-Kollywood-Plus-Logo-1-185x278.png" group-title="Galaxy Network" license_type="clearkey" license_key="81546df3f41c4a6dbc9a4efc7f2fb626:3928505f4054cf1fa935276fdbe40992",Galaxy Life
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=81546df3f41c4a6dbc9a4efc7f2fb626:3928505f4054cf1fa935276fdbe40992
+https://livestream.sunnxt.com/6b79451f54284b3fb680fd717ee008dc/SunLifeB_IN_index.mpd
+
+#EXTINF:-1 tvg-id="GalaxyMovieHD" tvg-name="Galaxy Movie HD" tvg-logo="https://bhoomtv.me/wp-content/uploads/2026/01/Neon-Kollywood-Plus-Logo-1-185x278.png" group-title="Galaxy Network" license_type="clearkey" license_key="351e547391bb45cbac66d2cb9ec0c294:3bd646753f4903eee3b404646c7819d3",Galaxy Movie HD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=351e547391bb45cbac66d2cb9ec0c294:3bd646753f4903eee3b404646c7819d3
+https://livestream.sunnxt.com/61477b4c8d8d45d5a49e044cc1dffc60/KTVHDB_IN_index.mpd
+
+#EXTINF:-1 tvg-id="GalaxyMusicHD" tvg-name="Galaxy Music HD" tvg-logo="https://bhoomtv.me/wp-content/uploads/2026/01/Neon-Kollywood-Plus-Logo-1-185x278.png" group-title="Galaxy Network" license_type="clearkey" license_key="b5a2c6d13b9748de9ceebc0a8adc8af3:e806fec1bf1c8a844216118c94bad020",Galaxy Music HD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=b5a2c6d13b9748de9ceebc0a8adc8af3:e806fec1bf1c8a844216118c94bad020
+https://livestream.sunnxt.com/d434796d90fa4dc9b7ecfacedbe683f1/SunMusicHDB_IN_index.mpd
+
+#EXTINF:-1 tvg-id="GalaxyTVHD" tvg-name="Galaxy TV HD" tvg-logo="https://bhoomtv.me/wp-content/uploads/2026/01/Neon-Kollywood-Plus-Logo-1-185x278.png" group-title="Galaxy Network" license_type="clearkey" license_key="3891557f1cb14dedb7545bf52499d748:fb662f742e5f5e0c61a7c1c66d2b019a",Galaxy TV HD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=3891557f1cb14dedb7545bf52499d748:fb662f742e5f5e0c61a7c1c66d2b019a
+https://livestream2.sunnxt.com/19ee29194c4d4fc286c3e697362e60cd/SunTVHDB_IN_index.mpd
+
+#EXTINF:-1 tvg-id="7SMusic" tvg-name="7S Music" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/12/ChatGPT-Image-Dec-16-2025-09_02_59-AM-1-185x278.png" group-title="Tamil Entertainment",7S Music
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://mumbai-edge.smartplaytv.in/7SMusic/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="AthavanTVHD" tvg-name="Athavan TV HD" tvg-logo="https://bhoomtv.org/wp-content/uploads/2020/01/ChatGPT-Image-Mar-4-2026-09_13_34-PM-1-185x278.png" group-title="Tamil Entertainment",Athavan TV HD
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://yupp-tv.keralive.workers.dev/120723/smil:athavantv1.smil/playlist.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="BTVHD" tvg-name="BTV HD" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/09/ChatGPT-Image-Nov-8-2025-09_10_07-AM-1-185x278.png" group-title="Tamil Entertainment",BTV HD
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://live.applelive.in/boobsh/boobsh/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="BoxHD" tvg-name="Box HD" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/11/Neon-BOX-HD-Wallpaper-1-185x278.png" group-title="Tamil Entertainment",Box HD
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://stream.ottlive.co.in/suriyantvtamil/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="CartoonNetwork" tvg-name="Cartoon Network" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/10/Vibrant-Cartoon-Network-Neon-Logo-1-185x278.png" group-title="Tamil Entertainment",Cartoon Network
+#EXTVLCOPT:http-referrer=https://b4uplay.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://login.bheem.tv/bpk-tv/22602/output/index.mpd?|Referer=https%3A//b4uplay.com/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="ChithiramTV" tvg-name="Chithiram TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2020/01/ChatGPT-Image-Nov-4-2025-10_02_05-PM-1.png" group-title="Tamil Entertainment",Chithiram TV
+#EXTVLCOPT:http-referrer=https://b4uplay.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://login.bheem.tv/bpk-tv/22378/output/index.mpd?|Referer=https%3A//b4uplay.com/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="ColorsTamilHD" tvg-name="Colors Tamil HD" tvg-logo="https://bhoomtv.org/wp-content/uploads/2020/03/ChatGPT-Image-Dec-22-2025-09_36_21-AM-1-185x278.png" group-title="Tamil Entertainment",Colors Tamil HD
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorstamilhd11.smil/chunklist.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="DDTamil" tvg-name="DD Tamil" tvg-logo="https://bhoomtv.org/wp-content/uploads/2020/01/ChatGPT-Image-Apr-10-2025-01_00_34-PM-185x278.png" group-title="Tamil Entertainment",DD Tamil
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://d2lk5u59tns74c.cloudfront.net/out/v1/abf46b14847e45499f4a47f3a9afe93d/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="DheeranTV" tvg-name="Dheeran TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2020/01/ChatGPT-Image-Apr-10-2025-01_13_42-PM-185x278.png" group-title="Tamil Entertainment",Dheeran TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://live.we2live.in/dheerantv/dheerantv/playlist.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="DhoolTV" tvg-name="Dhool TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/09/ChatGPT-Image-Sep-1-2026-04_14_28-PM-1.png" group-title="Tamil Entertainment",Dhool TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://d1msejlow1t3l4.cloudfront.net/fta/subhartitv/playlist.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="DiscoveryTamil" tvg-name="Discovery Tamil" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/12/ChatGPT-Image-Dec-20-2025-10_19_24-AM-1-185x278.png" group-title="Tamil Entertainment",Discovery Tamil
+#EXTVLCOPT:http-referrer=https://b4uplay.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://login.bheem.tv/bpk-tv/22652/output/index.mpd?|Referer=https%3A//b4uplay.com/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="EyeTVHD" tvg-name="Eye TV HD" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/09/ChatGPT-Image-Sep-24-2026-09_39_04-AM-1-185x278.png" group-title="Tamil Entertainment",Eye TV HD
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://mproxy.keralive.workers.dev/http://eyetv.live.mystreams.in/live/eyetv/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="IBCBakthi" tvg-name="IBC Bakthi" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/04/ChatGPT-Image-Apr-20-2025-10_57_18-PM-185x278.png" group-title="Tamil Entertainment",IBC Bakthi
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://webcast.emn.onl/IBC2/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="IBCTamil" tvg-name="IBC Tamil" tvg-logo="https://bhoomtv.org/wp-content/uploads/2020/01/ChatGPT-Image-Apr-10-2025-01_09_08-PM-185x278.png" group-title="Tamil Entertainment",IBC Tamil
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://webcast.emn.onl/IBC/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="IdhayamKids" tvg-name="Idhayam Kids" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/05/ChatGPT-Image-May-20-2026-10_36_19-AM-1-185x278.png" group-title="Tamil Entertainment",Idhayam Kids
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://sanplayout.xyz/live2/idhayamkidz/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="IdhayamTV" tvg-name="Idhayam TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/05/ChatGPT-Image-May-20-2026-10_20_23-AM-1-185x278.png" group-title="Tamil Entertainment",Idhayam TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://sanplayout.xyz/live2/idhayamtv/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="IsaiAruvi" tvg-name="Isai Aruvi" tvg-logo="https://bhoomtv.org/wp-content/uploads/2020/01/ChatGPT-Image-Nov-4-2025-09_58_56-PM-1.png" group-title="Tamil Entertainment",Isai Aruvi
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/isaiaruvi_nim_https/140622/isaiaruvi/playlist.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="JayaMax" tvg-name="Jaya Max" tvg-logo="https://bhoomtv.org/wp-content/uploads/2020/01/ChatGPT-Image-Dec-22-2025-09_31_58-AM-185x278.png" group-title="Tamil Entertainment",Jaya Max
+#EXTVLCOPT:http-referrer=https://b4uplay.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://login.bheem.tv/bpk-tv/22374/output/index.mpd?|Referer=https%3A//b4uplay.com/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="JayaMovie" tvg-name="Jaya Movie" tvg-logo="https://bhoomtv.org/wp-content/uploads/2020/01/ChatGPT-Image-Dec-22-2025-09_32_52-AM-1-185x278.png" group-title="Tamil Entertainment",Jaya Movie
+#EXTVLCOPT:http-referrer=https://b4uplay.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://login.bheem.tv/bpk-tv/22373/output/index.mpd?|Referer=https%3A//b4uplay.com/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="JayaTVHD" tvg-name="Jaya TV HD" tvg-logo="https://bhoomtv.org/wp-content/uploads/2020/01/ChatGPT-Image-Dec-22-2025-09_30_41-AM-1-185x278.png" group-title="Tamil Entertainment",Jaya TV HD
+#EXTVLCOPT:http-referrer=https://b4uplay.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://login.bheem.tv/bpk-tv/22376/output/index.mpd?|Referer=https%3A//b4uplay.com/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="KCMusic" tvg-name="KC Music" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/05/ChatGPT-Image-May-9-2026-04_56_29-PM-1-185x278.png" group-title="Tamil Entertainment",KC Music
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://rtmp.bmlive.net/bms/kcmusic/stream.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="KalaignarTV" tvg-name="Kalaignar TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2020/01/ChatGPT-Image-Nov-4-2025-09_55_31-PM-1.png" group-title="Tamil Entertainment",Kalaignar TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://segment.yuppcdn.net/240122/kalaignartv/playlist.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="KollywoodTV" tvg-name="Kollywood TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/07/Neon-Kollywood-TV-Logo-Poster-1-185x278.png" group-title="Tamil Entertainment",Kollywood TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://bhoomtv.keralive.workers.dev/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/starvijay_live_https/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="MKSix" tvg-name="MK Six" tvg-logo="https://bhoomtv.org/wp-content/uploads/2023/11/ChatGPT-Image-Apr-10-2025-11_37_09-AM-185x278.png" group-title="Tamil Entertainment",MK Six
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://cdn.pishow.tv/ott/live/1253/master.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="MadhimugamTV" tvg-name="Madhimugam TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2023/05/ChatGPT-Image-Apr-10-2025-12_39_40-PM-185x278.png" group-title="Tamil Entertainment",Madhimugam TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://yuppparoriglin.akamaized.net/181224/smil:mathimugam.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="MakkalTV" tvg-name="Makkal TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2020/01/ChatGPT-Image-Apr-10-2025-01_10_36-PM-185x278.png" group-title="Tamil Entertainment",Makkal TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://5k8q87azdy4v-hls-live.wmncdn.net/MAKKAL/271ddf829afeece44d8732757fba1a66.sdp/playlist.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="MoonTV" tvg-name="Moon TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2020/11/ChatGPT-Image-Apr-10-2025-05_30_59-PM-185x278.png" group-title="Tamil Entertainment",Moon TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://d1msejlow1t3l4.cloudfront.net/fta/moontv/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="Murasu" tvg-name="Murasu" tvg-logo="https://bhoomtv.org/wp-content/uploads/2020/01/ChatGPT-Image-Nov-4-2025-09_53_43-PM-1.png" group-title="Tamil Entertainment",Murasu
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://segment.yuppcdn.net/050522/murasu/playlist.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="NHTamilGold" tvg-name="NH Tamil Gold" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/04/ChatGPT-Image-Apr-23-2026-01_14_12-PM-1-185x278.png" group-title="Tamil Entertainment",NH Tamil Gold
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://d3arbp6l7f096k.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-gv6wgpbb4mgwk/playlist.m3u8?ads.ads_cdn=cf&ads.app_domain=APP_DOMAIN&ads.cdn=cf|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="PeppersTV" tvg-name="Peppers TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2020/11/ChatGPT-Image-Apr-10-2025-05_09_54-PM-185x278.png" group-title="Tamil Entertainment",Peppers TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://d1msejlow1t3l4.cloudfront.net/fta/peppers/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="PolimerTV" tvg-name="Polimer TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2020/01/ChatGPT-Image-Dec-22-2025-09_45_18-AM-1-185x278.png" group-title="Tamil Entertainment",Polimer TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://yupp-tv.keralive.workers.dev/120723/smil:polimertv1.smil/playlist.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="PrimeMusicHD" tvg-name="Prime Music HD" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/04/ChatGPT-Image-Apr-28-2026-08_18_51-PM-1-185x278.png" group-title="Tamil Entertainment",Prime Music HD
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://primenetwork.rojadigital.com/prime/music/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="PuthuyugamTV" tvg-name="Puthuyugam TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2020/01/ChatGPT-Image-Apr-10-2025-12_53_48-PM-185x278.png" group-title="Tamil Entertainment",Puthuyugam TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://da86m1sqpm3o0.cloudfront.net/260723/smil:puthuyugam1.smil/playlist.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="RajDigitalPlus" tvg-name="Raj Digital Plus" tvg-logo="https://bhoomtv.org/wp-content/uploads/2020/01/ChatGPT-Image-Oct-9-2025-09_30_48-PM-1-185x278.png" group-title="Tamil Entertainment",Raj Digital Plus
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://proxy.b4uplay.com/http://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RajTV_Digital_plus/master_1.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="RajMusix" tvg-name="Raj Musix" tvg-logo="https://bhoomtv.org/wp-content/uploads/2020/01/ChatGPT-Image-Oct-9-2025-09_49_13-PM-1-185x278.png" group-title="Tamil Entertainment",Raj Musix
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://proxy.b4uplay.com/http://livestream.rajtv.tv/hlslive/Admin/px08241087/live/Raj_Musix/master_1.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="RajTV" tvg-name="Raj TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2020/01/ChatGPT-Image-Oct-9-2025-09_28_02-PM-1-185x278.png" group-title="Tamil Entertainment",Raj TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://proxy.b4uplay.com/http://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RAJTV/master_1.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="RetroTV" tvg-name="Retro TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/06/RetroTV-Neon-Rainbow-Logo-1-185x278.png" group-title="Tamil Entertainment",Retro TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://sanplayout.xyz/live2/retromusichd/playlist.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="RojaMovies" tvg-name="Roja Movies" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/09/ChatGPT-Image-Nov-8-2025-09_15_14-AM-1-185x278.png" group-title="Tamil Entertainment",Roja Movies
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://ssai.adstudio.runn.media/manifest/live/runntv/rojamov/runntv/master.m3u8?&w=1920&h=1080&cb=1796184826684_54212&ip=117.216.148.94&ua=Mozilla%252F5.0%2520(Windows%2520NT%252010.0%253B%2520Win64%253B%2520x64)%2520AppleWebKit%252F537.36%2520(KHTML%252C%2520like%2520Gecko)%2520Chrome%252F158.0.0.0%2520Safari%252F537.36&app_bundle=runn.tv&app_name=RunnTV&app_store_url=https://runn.tv&url=https://runn.tv&ifa_type=webid&ifa=web_1794155893333_0sxoxq5be&device_os=web&app_version=1.0.0&did=web_1794155893333_0sxoxq5be&device_type=web&device_make=Desktop&device_model=Desktop&brand_name=Desktop&yo.pp=86-53-C2-30-2E-40&carrier=&gender=&age_group=&user_interests=&on_wifi=0&ram_gb=&content_categories=Movies&channel_name=ROJA%2520MOVIES&language=&content_title=&content_genre=Movies&rating=&content_id=&content_livestream=1&prodq=1&dur=&placement=1&ap=1&rt.uid=web_1794155893333_0sxoxq5be|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="RojaTV" tvg-name="Roja TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/09/ChatGPT-Image-Nov-8-2025-09_15_01-AM-1-185x278.png" group-title="Tamil Entertainment",Roja TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://ssai.adstudio.runn.media/manifest/live/runntv/rojatv/runntv/master.m3u8?&w=1920&h=1080&cb=1796184996884_96750&ip=117.216.148.94&ua=Mozilla%252F5.0%2520(Windows%2520NT%252010.0%253B%2520Win64%253B%2520x64)%2520AppleWebKit%252F537.36%2520(KHTML%252C%2520like%2520Gecko)%2520Chrome%252F158.0.0.0%2520Safari%252F537.36&app_bundle=runn.tv&app_name=RunnTV&app_store_url=https://runn.tv&url=https://runn.tv&ifa_type=webid&ifa=web_1794155893333_0sxoxq5be&device_os=web&app_version=1.0.0&did=web_1794155893333_0sxoxq5be&device_type=web&device_make=Desktop&device_model=Desktop&brand_name=Desktop&yo.pp=86-53-C2-30-2E-40&carrier=&gender=&age_group=&user_interests=&on_wifi=0&ram_gb=&content_categories=Entertainment&channel_name=ROJA%2520TV&language=&content_title=&content_genre=Entertainment&rating=&content_id=&content_livestream=1&prodq=1&dur=&placement=1&ap=1&rt.uid=web_1794155893333_0sxoxq5be|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="SalvationTV" tvg-name="Salvation TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/04/ChatGPT-Image-Apr-30-2025-10_05_22-PM-185x278.png" group-title="Tamil Entertainment",Salvation TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://ktismaservers.in:3902/live/salvationtvlive.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="SanaPlusHD" tvg-name="Sana Plus HD" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/04/ChatGPT-Image-Oct-18-2025-07_07_00-AM-1-185x278.png" group-title="Tamil Entertainment",Sana Plus HD
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://mumbai-edge.smartplaytv.in/SanaPlusHD/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="SanaTVHD" tvg-name="Sana TV HD" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/04/ChatGPT-Image-Oct-18-2025-07_05_58-AM-1-185x278.png" group-title="Tamil Entertainment",Sana TV HD
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://stream.ottlive.co.in/sanatv/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="SirippoliTV" tvg-name="Sirippoli TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2020/01/ChatGPT-Image-Nov-4-2025-10_01_25-PM-1.png" group-title="Tamil Entertainment",Sirippoli TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/siripoli_nim_https/240122/siripoli/playlist.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="SriSankaraTamil" tvg-name="Sri Sankara Tamil" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/03/ChatGPT-Image-Mar-4-2026-09_00_23-PM-1-185x278.png" group-title="Tamil Entertainment",Sri Sankara Tamil
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://d2gvyg6lvauoko.cloudfront.net/230226/srisankaratamil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="SuperfineFilmsTamil" tvg-name="Superfine Films Tamil" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/03/ChatGPT-Image-Jul-27-2026-10_07_44-PM-1-185x278.png" group-title="Tamil Entertainment",Superfine Films Tamil
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://runn-tv.keralive.workers.dev/runntv/stream/suptam/playlist.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="TNSETamil" tvg-name="TNSE Tamil" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/01/ChatGPT-Image-Jan-26-2026-01_21_41-PM-1-185x278.png" group-title="Tamil Entertainment",TNSE Tamil
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://5790d294af2dc.streamlock.net/mchanneltv24/mchanneltv24/playlist.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="TViHD" tvg-name="TVi HD" tvg-logo="https://bhoomtv.org/wp-content/uploads/2023/09/ChatGPT-Image-Apr-10-2025-11_20_52-AM-185x278.png" group-title="Tamil Entertainment",TVi HD
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://live.cmr24.fm/TVI/HD/playlist.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="TamilanTV" tvg-name="Tamilan TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2023/12/ChatGPT-Image-Sep-1-2025-11_45_07-AM-1-185x278.png" group-title="Tamil Entertainment",Tamilan TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://cdn.zionmediait.com/zionmediaitserver2024/97484f5ce6da96e496a9b87c439835d0.sdp/playlist.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="ThaaiTV" tvg-name="Thaai TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/09/ChatGPT-Image-Nov-8-2025-08_57_34-AM-1-185x278.png" group-title="Tamil Entertainment",Thaai TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://cd198.anystream.uk:9092/kaneen/thailive/playlist.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="ThalaaTV" tvg-name="Thalaa TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2023/12/ChatGPT-Image-Feb-18-2026-03_07_52-PM-1-185x278.png" group-title="Tamil Entertainment",Thalaa TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://d1rf0vmxuk9xgp.cloudfront.net/981f8f06-782a-4962-b5e0-7dcccd65279c_0_HLS/manifest.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="ThalaivarHits" tvg-name="Thalaivar Hits" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/06/ChatGPT-Image-Jun-18-2026-12_39_14-PM-1-185x278.png" group-title="Tamil Entertainment",Thalaivar Hits
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://cc-nuot8fierqxsv.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-nuot8fierqxsv/vglive-sk-505974/v1/019ed4237f0f15fc600b1796d4ad80/019ed42e801215fc600b1796d4ad83/playlist.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="VasanthTV" tvg-name="Vasanth TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2020/01/ChatGPT-Image-Nov-8-2025-08_29_03-AM-1-185x278.png" group-title="Tamil Entertainment",Vasanth TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://vasanth.pc.cdn.bitgravity.com/vasanth/secure/live/feed01/playlist_b250.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="VasanthamTV" tvg-name="Vasantham TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2023/10/ChatGPT-Image-Aug-21-2025-03_51_53-PM-1-185x278.png" group-title="Tamil Entertainment",Vasantham TV
+#EXTVLCOPT:http-referrer=https://b4uplay.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://tglmp01.akamaized.net/out/v1/8605c1013e3148aa809c296dd76c3fa5/manifest.mpd|Referer=https%3A//b4uplay.com/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="VendharTV" tvg-name="Vendhar TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2020/01/ChatGPT-Image-May-5-2026-12_39_47-PM-1-185x278.png" group-title="Tamil Entertainment",Vendhar TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://da86m1sqpm3o0.cloudfront.net/120723/smil:vendhartv.smil/playlist.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="WOWKidzTamil" tvg-name="WOW Kidz Tamil" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/03/ChatGPT-Image-Mar-4-2026-10_00_50-PM-1-185x278.png" group-title="Tamil Entertainment",WOW Kidz Tamil
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://yuppparoriglin.akamaized.net//181224//smil:wowkidztam.smil//playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="7Green4K" tvg-name="7 Green 4K" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/08/ChatGPT-Image-Aug-27-2025-10_22_25-PM-2-185x278.png" group-title="Tamil Local TV",7 Green 4K
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://account33.livebox.co.in/7GREEN4Khls/live.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="7StarTelevision" tvg-name="7Star Television" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/01/ChatGPT-Image-Jan-25-2026-11_27_07-PM-1-185x278.png" group-title="Tamil Local TV",7Star Television
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://annainew.livebox.co.in/7startvhls/livestream.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="AadhavanTamilTV" tvg-name="Aadhavan Tamil TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/04/Aadavan-Tamil-channel-logo-design-1-185x278.png" group-title="Tamil Local TV",Aadhavan Tamil TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://phoenixcreations.keralive.workers.dev/aadhavantamiltv/aadhavantamiltv/aadhavantamiltv/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="AalayamTV" tvg-name="Aalayam TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/09/ChatGPT-Image-Sep-4-2026-11_11_41-PM-1.png" group-title="Tamil Local TV",Aalayam TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://5dd3981940faa.streamlock.net/aalayamtv/aalayamtv/playlist.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="AaronTV" tvg-name="Aaron TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/05/ChatGPT-Image-May-11-2026-09_59_33-PM-1-185x278.png" group-title="Tamil Local TV",Aaron TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://stream.onecloudlive.in/sachintv/aarontvhd/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="AathiTV" tvg-name="Aathi TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/01/ChatGPT-Image-Jan-26-2026-01_18_27-PM-1-185x278.png" group-title="Tamil Local TV",Aathi TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://5790d294af2dc.streamlock.net/aathitv/aathitv/playlist.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="AbnazTV" tvg-name="Abnaz TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/08/ChatGPT-Image-Aug-8-2026-10_47_31-PM-1-185x278.png" group-title="Tamil Local TV",Abnaz TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://live.toponlinetv.com/abnaztv/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="AdhiyamanTV" tvg-name="Adhiyaman TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/05/ChatGPT-Image-May-5-2026-12_12_27-PM-1-185x278.png" group-title="Tamil Local TV",Adhiyaman TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://hd.singamcloud.in/adhiyamamtv/adhiyamamtv/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="AlphaTV" tvg-name="Alpha TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/09/ChatGPT-Image-Sep-4-2026-11_37_10-PM-1.png" group-title="Tamil Local TV",Alpha TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://bk7l2z5nlx53-hls-live.5centscdn.com/alpha/55f071ebe5152828fdcc330c765659ea.sdp/playlist.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="AmmaTV" tvg-name="Amma TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/01/ChatGPT-Image-Jan-25-2026-11_28_28-PM-1-185x278.png" group-title="Tamil Local TV",Amma TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://annainew.livebox.co.in/ammatvhls/live.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="AmmaVision" tvg-name="Amma Vision" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/11/ChatGPT-Image-Nov-10-2025-09_32_32-PM-1-185x278.png" group-title="Tamil Local TV",Amma Vision
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://view.rcserver.in/tmp_hls19/ammavision/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="AnnaiTV" tvg-name="Annai TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/01/ChatGPT-Image-Mar-2-2026-11_28_14-AM-1-185x278.png" group-title="Tamil Local TV",Annai TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://annainew.livebox.co.in/annailivehls/live.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="AppleTVMarthandam" tvg-name="Apple TV Marthandam" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/04/ChatGPT-Image-Apr-27-2026-09_35_47-AM-1-185x278.png" group-title="Tamil Local TV",Apple TV Marthandam
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://web.applelive.in/stream/appletv/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="ArchanaTV" tvg-name="Archana TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/10/Archana-TV-Glossy-Broadcast-Poster-1-185x278.png" group-title="Tamil Local TV",Archana TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://live-stream.in/archanatv/archanatv/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="ArighniTV" tvg-name="Arighni TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/04/ChatGPT-Image-Apr-24-2026-09_35_26-PM-1-185x278.png" group-title="Tamil Local TV",Arighni TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://dmtv.iptv.pics/live/dmtv/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="AsokaTV" tvg-name="Asoka TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/09/ChatGPT-Image-Sep-24-2025-03_50_28-PM-1-185x278.png" group-title="Tamil Local TV",Asoka TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://ipcloud.live/asokatv/asokahd/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="BSCOld" tvg-name="BSC Old" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/11/ChatGPT-Image-Nov-10-2025-10_26_07-PM-1-185x278.png" group-title="Tamil Local TV",BSC Old
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://app.ashokadigital.net/app/dd82e91b/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="BTVHD" tvg-name="BTV HD" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/09/ChatGPT-Image-Nov-8-2025-09_10_07-AM-1-185x278.png" group-title="Tamil Local TV",BTV HD
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://live.applelive.in/boobsh/boobsh/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="CTN" tvg-name="CTN" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/10/ChatGPT-Image-Oct-13-2025-07_24_27-AM-2-185x278.png" group-title="Tamil Local TV",CTN
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://rtmp.bmlive.net/ctn/ctntn/stream.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="DeviTV" tvg-name="Devi TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/08/ChatGPT-Image-Aug-29-2026-11_17_35-PM-1.png" group-title="Tamil Local TV",Devi TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://app.ashokadigital.net/app/7086d917/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="DureshTV" tvg-name="Duresh TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/11/DureshTV-Dynamic-Motion-Poster-1-185x278.png" group-title="Tamil Local TV",Duresh TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://mproxy.keralive.workers.dev/http://srvvii.nellaiiptv.com:8033/app-restream/e434f1-dureshtv/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="EagleTV" tvg-name="Eagle TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/08/ChatGPT-Image-Aug-21-2025-09_27_59-AM-1-185x278.png" group-title="Tamil Local TV",Eagle TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://rtmp.bmlive.net/bms/eagletv/stream.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="EyeTVHD" tvg-name="Eye TV HD" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/09/ChatGPT-Image-Sep-24-2026-09_39_04-AM-1-185x278.png" group-title="Tamil Local TV",Eye TV HD
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://mproxy.keralive.workers.dev/http://eyetv.live.mystreams.in/live/eyetv/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="FortChannels" tvg-name="Fort Channels" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/01/ChatGPT-Image-Jan-17-2026-02_02_42-PM-1-185x278.png" group-title="Tamil Local TV",Fort Channels
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://stream.onecloudlive.in/forttv/fortchannel/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="GemTV" tvg-name="Gem TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/09/ChatGPT-Image-Sep-25-2025-05_20_49-PM-1-185x278.png" group-title="Tamil Local TV",Gem TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://gemtv.circle7stream.com/gem/fcce47a8559e30755582c396ce7fce9e.sdp/playlist.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="GopuramTV" tvg-name="Gopuram TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/09/ChatGPT-Image-Sep-4-2026-11_20_49-PM-1.png" group-title="Tamil Local TV",Gopuram TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://gopuram.stream.onecloudlive.in/gopuram/gopuramhd/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="HarinTV" tvg-name="Harin TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/09/ChatGPT-Image-Sep-24-2025-09_01_23-AM-1-185x278.png" group-title="Tamil Local TV",Harin TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://ipcloud.live/harintv/harintvhd/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="IdhayamKids" tvg-name="Idhayam Kids" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/05/ChatGPT-Image-May-20-2026-10_36_19-AM-1-185x278.png" group-title="Tamil Local TV",Idhayam Kids
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://sanplayout.xyz/live2/idhayamkidz/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="IdhayamTV" tvg-name="Idhayam TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/05/ChatGPT-Image-May-20-2026-10_20_23-AM-1-185x278.png" group-title="Tamil Local TV",Idhayam TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://sanplayout.xyz/live2/idhayamtv/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="IrattaipaathaiTV" tvg-name="Irattaipaathai TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/10/ChatGPT-Image-Oct-17-2025-06_56_29-AM-1-185x278.png" group-title="Tamil Local TV",Irattaipaathai TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://account31.livebox.co.in/IRATTAIPAATHAITVhls/live.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="JayamTVKarur" tvg-name="Jayam TV Karur" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/11/ChatGPT-Image-Nov-11-2025-04_07_30-PM-1-185x278.png" group-title="Tamil Local TV",Jayam TV Karur
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://view.rcserver.in/tmp_hls10/jayamtvkarur/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="JayamTVSivakasi" tvg-name="Jayam TV Sivakasi" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/05/ChatGPT-Image-May-4-2026-07_13_23-AM-1-185x278.png" group-title="Tamil Local TV",Jayam TV Sivakasi
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://jayamtv-ott.tamilstream.in/jayamtv/sivakasi/playlist.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="JayamTVTrichy" tvg-name="Jayam TV Trichy" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/04/ChatGPT-Image-Apr-27-2026-09_19_07-AM-1-185x278.png" group-title="Tamil Local TV",Jayam TV Trichy
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://live.onecloudlive.in/jmhd/jmtv/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="JithTV" tvg-name="Jith TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/10/ChatGPT-Image-Oct-10-2025-07_52_39-AM-1-185x278.png" group-title="Tamil Local TV",Jith TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://sscloud7.com/live/jithtv/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="JosTVTirunelveli" tvg-name="Jos TV Tirunelveli" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/04/Dynamic-Jos-TV-logo-design-2-1-185x278.png" group-title="Tamil Local TV",Jos TV Tirunelveli
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://phoenixcreations.keralive.workers.dev/jostv/jostv/jostv/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="KCMusic" tvg-name="KC Music" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/05/ChatGPT-Image-May-9-2026-04_56_29-PM-1-185x278.png" group-title="Tamil Local TV",KC Music
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://rtmp.bmlive.net/bms/kcmusic/stream.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="KCTVCoimbatore" tvg-name="KC TV Coimbatore" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/10/ChatGPT-Image-May-11-2026-09_41_42-PM-1-185x278.png" group-title="Tamil Local TV",KC TV Coimbatore
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://rtmp.bmlive.net/bms/kctv/stream.m3u8?origin=github.com/amazeyourself|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="KMTelevision" tvg-name="KM Television" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/08/ChatGPT-Image-Aug-29-2026-11_44_46-PM-1.png" group-title="Tamil Local TV",KM Television
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://stream.ashokadigital.net/KMTELEVISION/kmtelevision/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="KhilaTV" tvg-name="Khila TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/08/ChatGPT-Image-Aug-24-2026-03_44_31-PM-1.png" group-title="Tamil Local TV",Khila TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://phoenixcreations.keralive.workers.dev/gun/khilatv/khilatv/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="LionTV" tvg-name="Lion TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/04/ChatGPT-Image-Apr-21-2026-12_23_08-PM-1-185x278.png" group-title="Tamil Local TV",Lion TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://stream.iplive.xyz/smmedia/liontv/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="MDNTV" tvg-name="MDN TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/05/ChatGPT-Image-May-11-2026-10_27_06-PM-1-185x278.png" group-title="Tamil Local TV",MDN TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://account18.livebox.co.in/IMAGESEQUENCEhls/live.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="MMTVValliyur" tvg-name="MM TV Valliyur" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/04/Bold-MM-HD-TV-logo-design-1-185x278.png" group-title="Tamil Local TV",MM TV Valliyur
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://phoenixcreations.keralive.workers.dev/mmtv/mmtv/mm/index.mpd|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="MNMusic" tvg-name="MN Music" tvg-logo="https://bhoomtv.org/wp-content/uploads/2021/04/ChatGPT-Image-Sep-23-2025-08_02_37-AM-1-185x278.png" group-title="Tamil Local TV",MN Music
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://mntv.livebox.co.in/musichls/live.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="MNTV" tvg-name="MN TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2021/04/ChatGPT-Image-Jan-11-2026-07_34_35-AM-1-185x278.png" group-title="Tamil Local TV",MN TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://mntv.livebox.co.in/mntvhls/live.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="ManasuTV" tvg-name="Manasu TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/09/ChatGPT-Image-Sep-25-2025-05_26_22-PM-1-185x278.png" group-title="Tamil Local TV",Manasu TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://stream6.livebox.co.in/manasutvhls/live.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="MangalamTVTirunelveli" tvg-name="Mangalam TV Tirunelveli" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/03/Vibrant-Mangalam-HD-logo-design-1-185x278.png" group-title="Tamil Local TV",Mangalam TV Tirunelveli
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://phoenixcreations.keralive.workers.dev/mangalamtv/mangalamtv/mangalam/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="MathiTV" tvg-name="Mathi TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/08/ChatGPT-Image-Aug-2-2026-09_59_56-PM-1-185x278.png" group-title="Tamil Local TV",Mathi TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://notvstream.in/mathitv/mathitv/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="MeiAlaiTV" tvg-name="Mei Alai TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/09/ChatGPT-Image-Sep-14-2026-07_54_49-AM-1.png" group-title="Tamil Local TV",Mei Alai TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://meialai.iptelevishion.com/meialai/2/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="MoonTVHD" tvg-name="Moon TV HD" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/10/ChatGPT-Image-May-11-2026-09_46_15-PM-1-185x278.png" group-title="Tamil Local TV",Moon TV HD
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://live.sscloud7.in/live/moontv/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="NagaTV" tvg-name="Naga TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/04/Naga-City-TV-logo-design-2-1-185x278.png" group-title="Tamil Local TV",Naga TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://phoenixcreations.keralive.workers.dev/nagatv/nagatv/nagatv/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="NijamTV" tvg-name="Nijam TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/11/Glossy-Golden-Tamil-Logo-Poster-1-185x278.png" group-title="Tamil Local TV",Nijam TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://nijamtv.nijamtv.org/live/nijamtv/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="NilaTV" tvg-name="Nila TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/09/NILATV-185x278.png" group-title="Tamil Local TV",Nila TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://live.olidigital.in/nilatv/nilatv/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="OliTVHD" tvg-name="Oli TV HD" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/10/Tamil-TV-channel-logo-design-1-185x278.png" group-title="Tamil Local TV",Oli TV HD
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://live.olidigital.in/olitv/olitv/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="OscarTV" tvg-name="Oscar TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/12/ChatGPT-Image-Dec-10-2025-12_52_23-PM-1-185x278.png" group-title="Tamil Local TV",Oscar TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://account21.livebox.co.in/oscartvhls/live.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="PrinceTV" tvg-name="Prince TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/06/ChatGPT-Image-Jun-18-2026-11_40_11-AM-1-185x278.png" group-title="Tamil Local TV",Prince TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://phoenixcreations.keralive.workers.dev/princetv/princetv/prince/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="PunnagaiDesamTV" tvg-name="Punnagai Desam TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/01/ChatGPT-Image-Jan-25-2026-11_46_48-PM-1-185x278.png" group-title="Tamil Local TV",Punnagai Desam TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://phoenixcreations.keralive.workers.dev/punnagaidesamtv/punnagaidesamtv/punnagaidesamtv/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="RJTamilTV" tvg-name="RJ Tamil TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/08/ChatGPT-Image-Aug-27-2025-10_25_51-PM-1-185x278.png" group-title="Tamil Local TV",RJ Tamil TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://ipcloud.live/rjtamiltv/rjtamil/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="RaagamTV" tvg-name="Raagam TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/01/ChatGPT-Image-Jan-18-2026-07_44_33-PM-1-185x278.png" group-title="Tamil Local TV",Raagam TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://stream.onecloudlive.in/raagamtv/raagamtvhd/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="RagamTV" tvg-name="Ragam TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/12/ChatGPT-Image-Dec-20-2025-10_38_39-AM-1-185x278.png" group-title="Tamil Local TV",Ragam TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://account26.livebox.co.in/RAGAMMTPhls/live.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="RightTV" tvg-name="Right TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/08/ChatGPT-Image-Aug-18-2026-05_01_16-PM-1-185x278.png" group-title="Tamil Local TV",Right TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://srv-i.maduraiiptv.in/live/righttv-sd/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="RockTV" tvg-name="Rock TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/09/ChatGPT-Image-Mar-11-2026-11_16_01-PM-1-185x278.png" group-title="Tamil Local TV",Rock TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://apis.avmediawork.in/tvhls/rocktv.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="RojaMovies" tvg-name="Roja Movies" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/09/ChatGPT-Image-Nov-8-2025-09_15_14-AM-1-185x278.png" group-title="Tamil Local TV",Roja Movies
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://ssai.adstudio.runn.media/manifest/live/runntv/rojamov/runntv/master.m3u8?&w=1920&h=1080&cb=1796184826684_54212&ip=117.216.148.94&ua=Mozilla%252F5.0%2520(Windows%2520NT%252010.0%253B%2520Win64%253B%2520x64)%2520AppleWebKit%252F537.36%2520(KHTML%252C%2520like%2520Gecko)%2520Chrome%252F158.0.0.0%2520Safari%252F537.36&app_bundle=runn.tv&app_name=RunnTV&app_store_url=https://runn.tv&url=https://runn.tv&ifa_type=webid&ifa=web_1794155893333_0sxoxq5be&device_os=web&app_version=1.0.0&did=web_1794155893333_0sxoxq5be&device_type=web&device_make=Desktop&device_model=Desktop&brand_name=Desktop&yo.pp=86-53-C2-30-2E-40&carrier=&gender=&age_group=&user_interests=&on_wifi=0&ram_gb=&content_categories=Movies&channel_name=ROJA%2520MOVIES&language=&content_title=&content_genre=Movies&rating=&content_id=&content_livestream=1&prodq=1&dur=&placement=1&ap=1&rt.uid=web_1794155893333_0sxoxq5be|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="RojaTV" tvg-name="Roja TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/09/ChatGPT-Image-Nov-8-2025-09_15_01-AM-1-185x278.png" group-title="Tamil Local TV",Roja TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://ssai.adstudio.runn.media/manifest/live/runntv/rojatv/runntv/master.m3u8?&w=1920&h=1080&cb=1796184996884_96750&ip=117.216.148.94&ua=Mozilla%252F5.0%2520(Windows%2520NT%252010.0%253B%2520Win64%253B%2520x64)%2520AppleWebKit%252F537.36%2520(KHTML%252C%2520like%2520Gecko)%2520Chrome%252F158.0.0.0%2520Safari%252F537.36&app_bundle=runn.tv&app_name=RunnTV&app_store_url=https://runn.tv&url=https://runn.tv&ifa_type=webid&ifa=web_1794155893333_0sxoxq5be&device_os=web&app_version=1.0.0&did=web_1794155893333_0sxoxq5be&device_type=web&device_make=Desktop&device_model=Desktop&brand_name=Desktop&yo.pp=86-53-C2-30-2E-40&carrier=&gender=&age_group=&user_interests=&on_wifi=0&ram_gb=&content_categories=Entertainment&channel_name=ROJA%2520TV&language=&content_title=&content_genre=Entertainment&rating=&content_id=&content_livestream=1&prodq=1&dur=&placement=1&ap=1&rt.uid=web_1794155893333_0sxoxq5be|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="SSSHD" tvg-name="SSS HD" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/08/ChatGPT-Image-Aug-29-2026-11_33_39-PM-1.png" group-title="Tamil Local TV",SSS HD
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://app.ashokadigital.net/app/74f6070c/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="SailamTV" tvg-name="Sailam TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/09/ChatGPT-Image-Sep-14-2025-06_16_10-PM-1-185x278.png" group-title="Tamil Local TV",Sailam TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://stream.onecloudlive.in/sailamtv/sailamtv/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="SanaPlusHD" tvg-name="Sana Plus HD" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/04/ChatGPT-Image-Oct-18-2025-07_07_00-AM-1-185x278.png" group-title="Tamil Local TV",Sana Plus HD
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://mumbai-edge.smartplaytv.in/SanaPlusHD/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="SanthiyaTVKumbakonam" tvg-name="Santhiya TV Kumbakonam" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/05/ChatGPT-Image-May-11-2026-10_10_46-PM-1-185x278.png" group-title="Tamil Local TV",Santhiya TV Kumbakonam
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://stream.onecloudlive.in/santhiyatv/santhiyatvhd/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="SarvikTV" tvg-name="Sarvik TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/05/ChatGPT-Image-May-11-2026-10_02_57-PM-1-185x278.png" group-title="Tamil Local TV",Sarvik TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://live3.onecloudlive.in/sachintv/sarvikhd/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="SasiTV" tvg-name="Sasi TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/09/ChatGPT-Image-Sep-13-2025-09_01_12-AM-1-185x278.png" group-title="Tamil Local TV",Sasi TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://phoenixcreations.keralive.workers.dev/sasitv/sasitv/sasitv/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="ShakthiChannel" tvg-name="Shakthi Channel" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/04/ChatGPT-Image-Apr-30-2026-10_11_32-AM-1-185x278.png" group-title="Tamil Local TV",Shakthi Channel
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://cloudstream4k.com/shakthihd/bsk/playlist.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="ShaliniTV" tvg-name="Shalini TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/12/ChatGPT-Image-Dec-20-2025-10_30_43-AM-1-185x278.png" group-title="Tamil Local TV",Shalini TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://app.ashokadigital.net/app/55c65ef4/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="SilverSatMedia" tvg-name="Silver Sat Media" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/08/ChatGPT-Image-Aug-30-2026-12_16_34-AM-1.png" group-title="Tamil Local TV",Silver Sat Media
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://sanplayout.xyz/live2/silversatmedia/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="SkyMediaTenkasi" tvg-name="Sky Media Tenkasi" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/09/ChatGPT-Image-Sep-19-2026-09_16_49-AM-1-185x278.png" group-title="Tamil Local TV",Sky Media Tenkasi
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://phoenixcreations.keralive.workers.dev/skymedia/skymedia/skymedia/index.mpd|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="SkyPlusTV" tvg-name="Sky Plus TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/09/ChatGPT-Image-Sep-18-2025-06_24_40-PM-1-185x278.png" group-title="Tamil Local TV",Sky Plus TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://ipcloud.live/skytv/skytv/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="SriSaiTV" tvg-name="Sri Sai TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/04/srisaitv-185x278.png" group-title="Tamil Local TV",Sri Sai TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://annainew.livebox.co.in/srisaihls/live.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="SriTV" tvg-name="Sri TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/06/ChatGPT-Image-Jun-18-2026-11_30_31-AM-1-185x278.png" group-title="Tamil Local TV",Sri TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://phoenixcreations.keralive.workers.dev/sritv/sritv/sri/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="StarMedia" tvg-name="Star Media" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/03/ChatGPT-Image-Mar-30-2026-03_49_26-PM-1-185x278.png" group-title="Tamil Local TV",Star Media
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://rtmp.notvstream.in/starmedia/starmedia/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="SubinTV" tvg-name="Subin TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/09/ChatGPT-Image-Mar-11-2026-11_20_45-PM-1-185x278.png" group-title="Tamil Local TV",Subin TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://stream.ottlive.co.in/subintvtamil/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="SuriyaTVTamil" tvg-name="Suriya TV Tamil" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/04/ChatGPT-Image-Mar-11-2026-11_31_35-PM-1-185x278.png" group-title="Tamil Local TV",Suriya TV Tamil
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://stream.ottlive.co.in/suryatvtamil/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="SuriyanTV" tvg-name="Suriyan TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/11/ChatGPT-Image-Nov-11-2025-03_56_21-PM-1-185x278.png" group-title="Tamil Local TV",Suriyan TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://view.rcserver.in/tmp_hls9/suriyantv/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="TNSETamil" tvg-name="TNSE Tamil" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/01/ChatGPT-Image-Jan-26-2026-01_21_41-PM-1-185x278.png" group-title="Tamil Local TV",TNSE Tamil
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://5790d294af2dc.streamlock.net/mchanneltv24/mchanneltv24/playlist.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="TamilOliTV" tvg-name="Tamil Oli TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/09/oli-1-185x278.png" group-title="Tamil Local TV",Tamil Oli TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://view.rcserver.in/tmp_hls7/tamilolitv/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="TamilViewTV" tvg-name="Tamil View TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/01/ChatGPT-Image-Jan-26-2026-01_19_56-PM-1-185x278.png" group-title="Tamil Local TV",Tamil View TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://5790d294af2dc.streamlock.net/tvt/tvt/playlist.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="ThaaiTV" tvg-name="Thaai TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/09/ChatGPT-Image-Nov-8-2025-08_57_34-AM-1-185x278.png" group-title="Tamil Local TV",Thaai TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://cd198.anystream.uk:9092/kaneen/thailive/playlist.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="ThendralTVAlangulam" tvg-name="Thendral TV Alangulam" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/01/ChatGPT-Image-Jan-25-2026-11_44_40-PM-1-185x278.png" group-title="Tamil Local TV",Thendral TV Alangulam
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://phoenixcreations.keralive.workers.dev/almthendraltv/almthendraltv/almthendraltv/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="UTVHD" tvg-name="UTV HD" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/04/ChatGPT-Image-Mar-11-2026-11_27_27-PM-1-185x278.png" group-title="Tamil Local TV",UTV HD
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://mumbai-edge.smartplaytv.in/utv/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="VTamil" tvg-name="V Tamil" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/04/ChatGPT-Image-Aug-2-2026-09_54_15-PM-1-185x278.png" group-title="Tamil Local TV",V Tamil
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://hlsstream.olidigital.in/vtv/vtv/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="VTamilHD" tvg-name="V Tamil HD" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/01/ChatGPT-Image-Jan-27-2026-10_56_23-PM-1-185x278.png" group-title="Tamil Local TV",V Tamil HD
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://app.ashokadigital.net/app/89c09acf/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="VTVEntertainment" tvg-name="VTV Entertainment" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/11/Neon-VTV-Entertainment-Logo-1-185x278.png" group-title="Tamil Local TV",VTV Entertainment
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://live-stream.in/vtv/vtv/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="VaagaiTV" tvg-name="Vaagai TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/08/ChatGPT-Image-Aug-29-2026-11_54_50-PM-1.png" group-title="Tamil Local TV",Vaagai TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://live-stream.in/vaagaitv/vaagaitv/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="VajraTV" tvg-name="Vajra TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/12/ChatGPT-Image-Dec-10-2025-04_41_06-PM-1-185x278.png" group-title="Tamil Local TV",Vajra TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://app.ashokadigital.net/app/3b31be9f/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="VajramTV" tvg-name="Vajram TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/12/ChatGPT-Image-Dec-10-2025-04_38_33-PM-1-185x278.png" group-title="Tamil Local TV",Vajram TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://app.ashokadigital.net/app/68b001a0/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="VeeraliTV" tvg-name="Veerali TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/08/ChatGPT-Image-Aug-27-2025-06_45_44-PM-1-185x278.png" group-title="Tamil Local TV",Veerali TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://ipcloud.live/veerali/veeralitv/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="VelichamTV" tvg-name="Velicham TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2024/01/ChatGPT-Image-Apr-10-2025-04_48_00-PM-185x278.png" group-title="Tamil Local TV",Velicham TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://cdn.smartstream.video/smartstream-us/velichamtv/velichamtv/playlist.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="VidiyalTV" tvg-name="Vidiyal TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/02/ChatGPT-Image-Feb-12-2026-11_50_35-AM-1-185x278.png" group-title="Tamil Local TV",Vidiyal TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://account11.livebox.co.in/vidyaltvhls/live.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="VinayagaTV" tvg-name="Vinayaga TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/08/ChatGPT-Image-Aug-29-2026-11_28_39-PM-1.png" group-title="Tamil Local TV",Vinayaga TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://app.ashokadigital.net/app/9d60f10e/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="WEBadugaTV" tvg-name="WE Baduga TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/10/ChatGPT-Image-Oct-8-2025-08_57_40-AM-1-185x278.png" group-title="Tamil Local TV",WE Baduga TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://rtmp.bmlive.net/webaduga/webaduga/stream.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="MNaduNews" tvg-name="MNadu News" tvg-logo="https://bhoomtv.org/wp-content/uploads/2023/05/Glossy-Red-M-Nadu-Neon-Logo-1-185x278.png" group-title="Tamil News",MNadu News
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://cloudcdnplayer.mslivestream.net/mslivecdn/mnadu/chunks.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="News18Tamilnadu" tvg-name="News 18 Tamilnadu" tvg-logo="https://bhoomtv.org/wp-content/uploads/2020/01/Dynamic-Tamil-News-18-Broadcast-Logo-185x278.png" group-title="Tamil News",News 18 Tamilnadu
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://n18syndication.akamaized.net/bpk-tv/News18_Tamil_Nadu_NW18_MOB/output01/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="NewsTamil247" tvg-name="News Tamil 24×7" tvg-logo="https://bhoomtv.org/wp-content/uploads/2022/03/Tamil-News-24X7-Digital-Globe-1-185x278.png" group-title="Tamil News",News Tamil 24×7
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://stream.ottlive.co.in/newstamil/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="News7Tamil" tvg-name="News7 Tamil" tvg-logo="https://bhoomtv.org/wp-content/uploads/2020/01/Glossy-NEWS-7-Tamil-Logo-1-185x278.png" group-title="Tamil News",News7 Tamil
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://segment.yuppcdn.net/240122/news7/playlist.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="PolimerNews" tvg-name="Polimer News" tvg-logo="https://bhoomtv.org/wp-content/uploads/2020/01/Vibrant-Polimer-News-Broadcast-Badge-1-185x278.png" group-title="Tamil News",Polimer News
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://segment.yuppcdn.net/110322/polimernews/playlist.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="PuthiyaThalaimurai" tvg-name="Puthiya Thalaimurai" tvg-logo="https://bhoomtv.org/wp-content/uploads/2020/01/Neon-Tamil-News-Channel-Branding-1-185x278.png" group-title="Tamil News",Puthiya Thalaimurai
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://segment.yuppcdn.net/240122/puthiya/playlist.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+#EXTINF:-1 tvg-id="SeithigalTV" tvg-name="Seithigal TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2020/01/Tamil-News-Sunburst-Logo-1-185x278.png" group-title="Tamil News",Seithigal TV
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://livegeoroueu.akamaized.net/120723/smil:seithagal.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
