@@ -6,7 +6,20 @@
 
 
 
-#EXTM3U
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 #EXTINF:-1 tvg-chno="1" tvg-id="23040" tvg-name="VOD 1" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_1_1728458922_thumb.png" group-title="Nepali Channels",VOD 1
 http://maxotts.maxdigitaltv.com/x-media/C94/master.m3u8
 #EXTINF:-1 tvg-chno="2" tvg-id="20055" tvg-name="RODHI TV" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_2_1728459238_thumb.png" group-title="Nepali Channels",RODHI TV
@@ -2597,6 +2610,9 @@ https://download.quranicaudio.com/qdc/abdurrahmaan_as_sudais/murattal/96.mp3
 https://stream.zeno.fm/pcmmlmkpvmmvv
 #EXTINF:-1,vedio
 https://cdn.jwplayer.com/videos/LNdcgulf-o4j6Jv34.m3u8
+
+
+
 
 
 
